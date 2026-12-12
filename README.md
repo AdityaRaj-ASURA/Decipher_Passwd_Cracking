@@ -23,4 +23,5 @@ A high-speed password hash deciphering and permutation engine designed to crack 
 * **Distributed Multi-Node Cracking:** Expanding the remote execution feature to distribute permutation ranges across multiple cloud nodes simultaneously.
 
 *RESULT :-
-<img width="1417" height="617" alt="Screenshot_2026-12-12_19_41_37" src="https://github.com/user-attachments/assets/d0bcd572-6454-4ac1-83ef-b8dac1c2d6c0" />
+<img width="993" height="821" alt="Screenshot 2026-12-12 200118" src="https://github.com/user-attachments/assets/9965dd31-1ac6-4180-b1d8-fdbcad9bbf42" />
+
